@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Olive Clothing Brand</title>
+
+<style>
+/* ========== GLOBAL ========== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #f5f0e6; /* beige background for sections */
+    color: #3b3c36;
+}
+
+/* ========== NAVBAR ========== */
+nav {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background: rgba(245, 240, 230, 0.95);
+    backdrop-filter: blur(5px);
+    padding: 15px 0;
+    z-index: 1000;
+    border-bottom: 1px solid #dcd8cc;
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    list-style: none;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #556b2f; /* olive */
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+nav ul li a:hover {
+    color: #8f9779;
+}
+
+/* ========== HERO SECTION ========== */
+.hero {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 0 20px;
+    background-image: url('https://static.vecteezy.com/system/resources/previews/023/870/182/non_2x/olive-green-silk-cloth-folded-fabric-realistic-free-vector.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    position: relative;
+    
+}
+
+.hero::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.35); /* dark overlay for readability */
+}
+
+.hero-content {
+    position: relative;
+    color: #f5f0e6; /* beige text over dark overlay */
+    max-width: 700px;
+    z-index: 1;
+}
+
+.hero h1 {
+    font-size: 3rem;
+    margin-bottom: 20px;
+    text-shadow:#dcd8cc 0px 10px 30px;
+}
+
+.hero p {
+    font-size: 1.2rem;
+    margin-bottom: 30px;
+}
+
+.hero button {
+    padding: 14px 40px;
+    background: #556b2f; /* olive */
+    color: #f5f0e6;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: transform 0.3s, box-shadow 0.3s;
+    box-shadow: #556b2f 0px 5px 30px;
+}
+
+.hero button:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px rgba(85,107,47,0.6);
+}
+
+
+/* ========== FEATURES SECTION ========== */
+section {
+    padding: 80px 8%;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.section-title h2 {
+    color: #556b2f;
+    font-size: 2.2rem;
+}
+
+.features {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+}
+
+.feature-box {
+    background: #f5f0e6;
+    padding: 30px;
+    border-radius: 15px;
+    text-align: center;
+    transition: transform 0.3s, box-shadow 0.3s;
+    box-shadow: 0 10px 30px rgba(63, 83, 29, 0.2);
+}
+
+.feature-box:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 40px rgba(85,107,47,0.4);
+}
+
+.feature-box h3 {
+    color: #556b2f;
+    margin-bottom: 10px;
+}
+
+.feature-box p {
+    color: #3b3c36;
+}
+
+/* ========== CTA SECTION ========== */
+.cta {
+    background: linear-gradient(135deg, #8f9779, #556b2f);
+    color: #f5f0e6;
+    text-align: center;
+    padding: 70px 20px;
+    border-radius: 20px;
+    margin: 80px 8%;
+    box-shadow: #b9ce94 0px 30px 30px;
+}
+
+.cta h2 {
+    font-size: 2rem;
+    margin-bottom: 15px;
+}
+
+.cta button {
+    margin-top: 20px;
+    padding: 14px 40px;
+    background: #f5f0e6;
+    color: #556b2f;
+    border: none;
+    border-radius: 30px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: transform 0.3s, background 0.3s;
+}
+
+.cta button:hover {
+    transform: scale(1.05);
+    background: #e0dfd5;
+}
+
+/* ========== RESPONSIVE ========== */
+@media (max-width: 768px) {
+    .hero h1 {
+        font-size: 2.3rem;
+    }
+    
+    nav ul {
+        gap: 18px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav>
+    <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#features">Features</a></li>
+        <li><a href="#cta">Shop Now</a></li>
+    </ul>
+</nav>
+
+<!-- HERO -->
+
+<section class="hero" id="home">
+    <div class="hero-content">
+        <h1 class="brand-name">Olive Threads</h1>
+        <p class="hero-subtitle">
+            Premium clothing crafted for elegance and comfort.  
+            Discover our latest collection of stylish, eco-friendly fabrics designed for everyday luxury.
+        </p> 
+        <button>Shop Now</button>
+    </div>
+</section>
+
+
+<!-- FEATURES -->
+<section id="features">
+    <div class="section-title">
+        <h2>Why Choose Us</h2>
+    </div>
+    <div class="features">
+        <div class="feature-box">
+            <h3>Premium Fabric</h3>
+            <p>Only the finest fabrics, soft, smooth, and long-lasting.</p>
+        </div>
+        <div class="feature-box">
+            <h3>Eco-Friendly</h3>
+            <p>Sustainable production that’s gentle on the planet.</p>
+        </div>
+        <div class="feature-box">
+            <h3>Modern Design</h3>
+            <p>Stylish, minimal, and versatile clothing for all occasions.</p>
+        </div>
+    </div>
+</section>
+
+<!-- CALL TO ACTION -->
+<section class="cta" id="cta">
+    <h2>Start Your Olive Threads Journey Today</h2>
+    <p>Browse our collection and find your perfect outfit.</p>
+    <button>Shop Collection</button>
+</section>
+
+</body>
+</html>

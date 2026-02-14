@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+
+    <style>
+   
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', sans-serif;
+        }
+
+        body {
+            background-color: #0f172a;
+            color: #e5e7eb;
+            line-height: 1.6;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        h1, h2 {
+            color: #081f29;
+            margin-bottom: 10px;
+             
+            text-shadow:
+           0 0 5px #c5d3da,
+           0 0 15px #c5d3da,
+           0 0 30px #c5d3da;
+        }
+
+
+        section {
+            padding: 60px 20px;
+            max-width: 1100px;
+            margin: auto;
+        }
+
+
+        nav {
+            background: #020617;
+            padding: 15px 0;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        nav ul {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            list-style: none;
+        }
+
+        nav ul li a {
+            color: #e5e7eb;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+
+        nav ul li a:hover {
+            color: #38bdf8;
+        }
+
+
+        .about p {
+            max-width: 700px;
+            margin-top: 15px;
+            color: #cbd5f5;
+        }
+
+      .skills-container {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+        gap: 20px;
+        margin-top: 30px;
+        }
+
+        .skill {
+         background: #020617;
+         padding: 20px;
+         text-align: center;
+         border-radius: 10px;
+
+        box-shadow:
+        0 10px 20px rgba(139, 214, 247, 0.45);
+
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+        .skill:hover {
+            transform: translateY(-8px);
+            background: #1e293b;
+        }
+
+        .projects-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+            margin-top: 30px;
+        }
+
+        .project {
+            background: #020617;
+            padding: 20px;
+            border-radius: 12px;
+            transition: transform 0.3s, box-shadow 0.3s;
+            box-shadow:
+        0 10px 20px rgba(139, 214, 247, 0.45);
+
+        }
+
+        .project:hover {
+            transform: scale(1.03);
+            box-shadow: 0 10px 30px rgba(56, 189, 248, 0.2);
+        }
+
+        .project h3 {
+            margin-bottom: 10px;
+            color: #f3f7f8;
+          
+        }
+
+       
+        .contact p {
+            margin: 10px 0;
+            color: #cbd5f5;
+        }
+
+        .contact a {
+            color: #f6f8f8;
+            transition: opacity 0.3s;
+        }
+
+        .contact a:hover {
+            opacity: 0.7;
+        }
+
+    
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #020617;
+            color: #94a3b8;
+            font-size: 14px;
+        }
+
+       
+        @media (max-width: 768px) {
+            nav ul {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            section {
+                padding: 40px 15px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+
+    <nav>
+        <ul>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+   
+    <section id="about" class="about">
+        <h1>About Me</h1>
+        <p>
+            Hello! I am a passionate developer who loves building clean,
+            responsive, and user-friendly websites. I enjoy learning new
+            technologies and improving my skills through real-world projects.
+        </p>
+    </section>
+
+   
+    <section id="skills">
+        <h2>Skills</h2>
+        <div class="skills-container">
+            <div class="skill">HTML5</div>
+            <div class="skill">CSS3</div>
+            <div class="skill">JavaScript</div>
+            <div class="skill">Responsive Design</div>
+            <div class="skill">UI/UX Basics</div>
+            <div class="skill">Git & GitHub</div>
+        </div>
+    </section>
+
+   
+    <section id="projects">
+        <h2>Projects</h2>
+        <div class="projects-container">
+            <div class="project">
+                <h3>Portfolio Website</h3>
+                <p>A modern personal portfolio built using HTML and CSS.</p>
+            </div>
+            <div class="project">
+                <h3>Pharmacy Management System</h3>
+                <p>Database-driven system for managing medicines and sales.</p>
+            </div>
+            <div class="project">
+                <h3>Calculator App</h3>
+                <p>Command-line calculator supporting basic arithmetic.</p>
+            </div>
+        </div>
+    </section>
+
+    
+    <section id="contact" class="contact">
+        <h2>Contact</h2>
+        <p>Email: <a href="mailto:yourname@email.com">yourname@email.com</a></p>
+        <p>LinkedIn: <a href="#">linkedin.com/in/yourprofile</a></p>
+        <p>GitHub: <a href="#">github.com/yourusername</a></p>
+    </section>
+
+   
+    <footer>
+        © 2026 | Designed with  using HTML & CSS
+    </footer>
+
+</body>
+</html>
